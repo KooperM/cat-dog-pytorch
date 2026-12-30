@@ -1,0 +1,11 @@
+dog-cat-full-dataset/
+data/
+dataset/
+models/
+*.pth
+*.pt
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
